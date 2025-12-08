@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me | Ali Nadeem</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #0a0a0a;
+      color: white;
+    }
+
+    .about {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 60px 10%;
+    }
+
+    .about-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .about-img img {
+      width: 300px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 50%;
+      box-shadow: 0 0 30px #0ef;
+    }
+
+    .about-content {
+      flex: 1;
+      max-width: 600px;
+    }
+
+    .about-content h1 {
+      font-size: 2.5rem;
+      color: #0ef;
+      margin-bottom: 10px;
+    }
+
+    .about-content h2 {
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+    }
+
+    .about-content h2 span {
+      color: #0ef;
+    }
+
+    .about-content p {
+      line-height: 1.7;
+      font-size: 1rem;
+      margin-bottom: 40px;
+      color: #dcdcdc;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      margin-bottom: 40px;
+    }
+
+    .skill-box {
+      background: #111;
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      border: 1px solid #0ef;
+      transition: 0.4s;
+    }
+
+    .skill-box:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 25px #0ef;
+    }
+
+    .skill-box i {
+      font-size: 30px;
+      color: #0ef;
+      margin-bottom: 15px;
+    }
+
+    .skill-box h3 {
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #0ef;
+      color: #000;
+      padding: 12px 25px;
+      border-radius: 25px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      box-shadow: 0 0 20px #0ef;
+      background: #000;
+      color: #0ef;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="about">
+    <div class="about-container">
+      <div class="about-img">
+        <img src="/07bd6086-28ea-4b0f-bef0-a6e59bf9b3ce.jpeg" alt="Ali Nadeem">
+      </div>
+
+      <div class="about-content">
+        <h1>About Me</h1>
+        <h2>I'm <span>Ali Nadeem</span></h2>
+        <p>
+          I’m a passionate <strong>Video Editor</strong>, <strong>Graphic Designer</strong>, and 
+          <strong>Social Media Handler</strong> who turns creative ideas into stunning visuals.  
+          With a keen eye for detail and storytelling, I help brands and individuals stand out through engaging videos, 
+          modern designs, and smart social strategies.
+        </p>
+
+        <div class="skills"  >
+          <div class="skill-box">
+            <i class="fa-solid fa-video"></i>
+            <h3>Video Editing</h3>
+            <p>I craft cinematic videos, smooth transitions, and storytelling edits that capture attention.</p>
+          </div>
+
+          <div class="skill-box">
+            <i class="fa-solid fa-palette"></i>
+            <h3>Graphic Design</h3>
+            <p>I create eye-catching posters, thumbnails, and brand designs with a modern, clean look.</p>
+          </div>
+
+          <div class="skill-box">
+            <i class="fa-solid fa-bullhorn"></i>
+            <h3>Social Media Handling</h3>
+            <p>I manage and grow social pages by creating engaging content and building strong audience connections.</p>
+          </div>
+        </div>
+
+        <a href="index.html" class="btn">Back to Home</a>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
